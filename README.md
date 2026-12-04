@@ -46,12 +46,12 @@ Total: **12,423** lines of code across **125** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 0 | 4 | 1 | 1 | 0 | 5 |
-| last60d | 2026-10-03 | 0 | 7 | 1 | 1 | 0 | 8 |
-| 90d | 2026-09-03 | 1 | 13 | 1 | 2 | 1 | 17 |
-| last180d | 2026-06-05 | 2 | 27 | 1 | 2 | 2 | 31 |
-| 360d | 2025-12-07 | 17 | 100 | 1 | 32 | 6 | 157 |
-| last720d | 2024-12-12 | 17 | 100 | 1 | 32 | 6 | 190 |
+| 30d | 2026-11-04 | 0 | 4 | 1 | 1 | 0 | 5 |
+| last60d | 2026-10-05 | 0 | 7 | 1 | 1 | 0 | 8 |
+| 90d | 2026-09-05 | 1 | 13 | 1 | 2 | 1 | 17 |
+| last180d | 2026-06-07 | 2 | 27 | 1 | 2 | 2 | 31 |
+| 360d | 2025-12-09 | 17 | 100 | 1 | 32 | 6 | 157 |
+| last720d | 2024-12-14 | 17 | 100 | 1 | 32 | 6 | 190 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for whosthere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:28:42Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:20:04Z._
