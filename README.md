@@ -31,7 +31,7 @@ Total: **12,423** lines of code across **125** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.0` (2026-09-29)
-- **Last commit**: 2026-12-10
+- **Last commit**: 2026-12-17
 - **Assets in release**: 12
 
 ## Popularity
@@ -40,18 +40,18 @@ Total: **12,423** lines of code across **125** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 102 · **Open PRs**: 1 · **Closed issues**: 32 · **Open issues**: 7 · **Commits**: 192
+- **Releases**: 17 · **Merged PRs**: 103 · **Open PRs**: 0 · **Closed issues**: 32 · **Open issues**: 7 · **Commits**: 193
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 4 | 1 | 1 | 1 | 5 |
-| last60d | 2026-10-17 | 0 | 8 | 1 | 1 | 1 | 9 |
-| 90d | 2026-09-17 | 1 | 13 | 1 | 2 | 2 | 16 |
-| last180d | 2026-06-19 | 2 | 26 | 1 | 2 | 3 | 30 |
-| 360d | 2025-12-21 | 17 | 102 | 1 | 32 | 7 | 158 |
-| last720d | 2024-12-26 | 17 | 102 | 1 | 32 | 7 | 192 |
+| 30d | 2026-11-17 | 0 | 5 | 0 | 0 | 1 | 6 |
+| last60d | 2026-10-18 | 0 | 9 | 0 | 1 | 1 | 10 |
+| 90d | 2026-09-18 | 1 | 14 | 0 | 2 | 2 | 17 |
+| last180d | 2026-06-20 | 2 | 27 | 0 | 2 | 3 | 31 |
+| 360d | 2025-12-22 | 17 | 103 | 0 | 32 | 7 | 159 |
+| last720d | 2024-12-27 | 17 | 103 | 0 | 32 | 7 | 193 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for whosthere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:02:13Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:52:54Z._
