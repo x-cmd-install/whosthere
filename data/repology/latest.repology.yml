@@ -101,3 +101,27 @@
   status: newest
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: whosthere
+  binname: whosthere
+  visiblename: whosthere
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Local Area Network discovery tool
+  maintainers:
+    - brenekh@aur
+  licenses:
+    - Apache-2.0
+- repo: vaur
+  srcname: whosthere-bin
+  binname: whosthere-bin
+  visiblename: whosthere-bin
+  version: 0.9.0
+  origversion: 0.9.0-1
+  status: newest
+  summary: Local Area Network discovery tool with a modern Terminal User Interface
+  maintainers:
+    - mopoke@aur
+  licenses:
+    - MIT
