@@ -36,22 +36,22 @@ x install whosthere
 
 ## 流行度
 
-- **Star**: 2,489 · **Fork**: 75 · **开放 issue**: 40 · **贡献者**: 11
+- **Star**: 2,490 · **Fork**: 75 · **开放 issue**: 40 · **贡献者**: 11
 
 ## 累计统计
 
-- **发布数**: 17 · **已合并 PR**: 104 · **开放 PR**: 2 · **已关闭 issue**: 33 · **开放 issue**: 7 · **提交数**: 194
+- **发布数**: 17 · **已合并 PR**: 104 · **开放 PR**: 3 · **已关闭 issue**: 33 · **开放 issue**: 7 · **提交数**: 194
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 3 | 2 | 1 | 1 | 4 |
-| last60d | 2026-11-02 | 0 | 8 | 2 | 2 | 1 | 9 |
-| 90d | 2026-10-03 | 0 | 11 | 2 | 2 | 1 | 12 |
-| last180d | 2026-07-05 | 2 | 24 | 2 | 3 | 3 | 30 |
-| 360d | 2026-01-06 | 17 | 103 | 2 | 31 | 7 | 144 |
-| last720d | 2025-01-11 | 17 | 104 | 2 | 33 | 7 | 194 |
+| 30d | 2026-12-03 | 0 | 3 | 3 | 1 | 1 | 4 |
+| last60d | 2026-11-03 | 0 | 8 | 3 | 2 | 1 | 9 |
+| 90d | 2026-10-04 | 0 | 11 | 3 | 2 | 1 | 12 |
+| last180d | 2026-07-06 | 2 | 24 | 3 | 3 | 2 | 30 |
+| 360d | 2026-01-07 | 17 | 103 | 3 | 31 | 7 | 144 |
+| last720d | 2025-01-12 | 17 | 104 | 3 | 33 | 7 | 194 |
 
 ## Release 资产
 
@@ -70,15 +70,6 @@ x install whosthere
 | [whosthere_0.9.0_windows_amd64.tar.gz](https://github.com/ramonvermeulen/whosthere/releases/download/v0.9.0/whosthere_0.9.0_windows_amd64.tar.gz) | 6.9 MiB | `native/win/x64` |
 | [whosthere_0.9.0_windows_arm64.tar.gz](https://github.com/ramonvermeulen/whosthere/releases/download/v0.9.0/whosthere_0.9.0_windows_arm64.tar.gz) | 6.3 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/whosthere) 上共有 **12** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**2** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.9.0` | ✅ latest |
-| Nix unstable | `0.9.0` | ✅ latest |
-
 ## 改进这些数据
 
 whosthere 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `whosthere` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +79,4 @@ whosthere 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T07:22:12Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T06:53:18Z._

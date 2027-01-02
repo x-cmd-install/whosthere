@@ -36,22 +36,22 @@ Total: **12,423** lines of code across **125** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,489 · **Forks**: 75 · **Open issues**: 40 · **Contributors**: 11
+- **Stars**: 2,490 · **Forks**: 75 · **Open issues**: 40 · **Contributors**: 11
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 104 · **Open PRs**: 2 · **Closed issues**: 33 · **Open issues**: 7 · **Commits**: 194
+- **Releases**: 17 · **Merged PRs**: 104 · **Open PRs**: 3 · **Closed issues**: 33 · **Open issues**: 7 · **Commits**: 194
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 3 | 2 | 1 | 1 | 4 |
-| last60d | 2026-11-02 | 0 | 8 | 2 | 2 | 1 | 9 |
-| 90d | 2026-10-03 | 0 | 11 | 2 | 2 | 1 | 12 |
-| last180d | 2026-07-05 | 2 | 24 | 2 | 3 | 3 | 30 |
-| 360d | 2026-01-06 | 17 | 103 | 2 | 31 | 7 | 144 |
-| last720d | 2025-01-11 | 17 | 104 | 2 | 33 | 7 | 194 |
+| 30d | 2026-12-03 | 0 | 3 | 3 | 1 | 1 | 4 |
+| last60d | 2026-11-03 | 0 | 8 | 3 | 2 | 1 | 9 |
+| 90d | 2026-10-04 | 0 | 11 | 3 | 2 | 1 | 12 |
+| last180d | 2026-07-06 | 2 | 24 | 3 | 3 | 2 | 30 |
+| 360d | 2026-01-07 | 17 | 103 | 3 | 31 | 7 | 144 |
+| last720d | 2025-01-12 | 17 | 104 | 3 | 33 | 7 | 194 |
 
 ## Release assets
 
@@ -70,15 +70,6 @@ Total: **12,423** lines of code across **125** files in the top 5 languages.
 | [whosthere_0.9.0_windows_amd64.tar.gz](https://github.com/ramonvermeulen/whosthere/releases/download/v0.9.0/whosthere_0.9.0_windows_amd64.tar.gz) | 6.9 MiB | `native/win/x64` |
 | [whosthere_0.9.0_windows_arm64.tar.gz](https://github.com/ramonvermeulen/whosthere/releases/download/v0.9.0/whosthere_0.9.0_windows_arm64.tar.gz) | 6.3 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **12** distros on [repology.org](https://repology.org/project/whosthere). **9** are ✅ on the latest upstream release, **2** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.9.0` | ✅ latest |
-| Nix unstable | `0.9.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for whosthere lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `whosthere` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +79,4 @@ Install metadata for whosthere lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:22:12Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:53:18Z._
